@@ -1,0 +1,8 @@
+node_modules
+dist
+*.log
+.env
+# La base de dades local (fitxer SQLite) no es puja
+*.db
+*.db-*
+.bd-creada
